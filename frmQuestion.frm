@@ -2,7 +2,7 @@ VERSION 5.00
 Begin VB.Form frmQuestion 
    BorderStyle     =   1  'Fixed Single
    Caption         =   "Question"
-   ClientHeight    =   6285
+   ClientHeight    =   7290
    ClientLeft      =   45
    ClientTop       =   435
    ClientWidth     =   5520
@@ -10,14 +10,38 @@ Begin VB.Form frmQuestion
    LinkTopic       =   "Form1"
    MaxButton       =   0   'False
    MinButton       =   0   'False
-   ScaleHeight     =   6285
+   ScaleHeight     =   7290
    ScaleWidth      =   5520
    StartUpPosition =   2  'CenterScreen
+   Begin VB.CommandButton btnShowAnswer 
+      Caption         =   "Show Answer"
+      Height          =   495
+      Left            =   353
+      TabIndex        =   8
+      Top             =   5640
+      Width           =   1215
+   End
+   Begin VB.CommandButton cmdConfig 
+      Caption         =   "Configure"
+      Height          =   495
+      Left            =   353
+      TabIndex        =   7
+      Top             =   6600
+      Width           =   1215
+   End
+   Begin VB.CommandButton cmdExit 
+      Caption         =   "Exit"
+      Height          =   495
+      Left            =   3953
+      TabIndex        =   6
+      Top             =   6600
+      Width           =   1215
+   End
    Begin VB.Frame FrameAnswer 
       Caption         =   "Answer"
       Height          =   1935
       Left            =   120
-      TabIndex        =   5
+      TabIndex        =   4
       Top             =   3480
       Width           =   5175
       Begin VB.TextBox txtAnswer 
@@ -28,17 +52,17 @@ Begin VB.Form frmQuestion
          Locked          =   -1  'True
          MultiLine       =   -1  'True
          ScrollBars      =   2  'Vertical
-         TabIndex        =   6
+         TabIndex        =   5
          Top             =   240
          Visible         =   0   'False
          Width           =   4935
       End
    End
    Begin VB.CommandButton cmdDone 
-      Caption         =   "Done"
+      Caption         =   "Sleep"
       Height          =   495
-      Left            =   4013
-      TabIndex        =   4
+      Left            =   3953
+      TabIndex        =   3
       Top             =   5640
       Width           =   1215
    End
@@ -46,14 +70,6 @@ Begin VB.Form frmQuestion
       Caption         =   "Next Question"
       Height          =   495
       Left            =   2153
-      TabIndex        =   3
-      Top             =   5640
-      Width           =   1215
-   End
-   Begin VB.CommandButton btnShowAnswer 
-      Caption         =   "Show Answer"
-      Height          =   495
-      Left            =   293
       TabIndex        =   2
       Top             =   5640
       Width           =   1215
@@ -111,10 +127,33 @@ Attribute VB_Exposed = False
 
 Option Explicit
 Private mbDoAnother As Boolean
+Public mbShowConfig As Boolean
+Public mbExit As Boolean
+
+Public Property Get ExitNow() As Boolean
+    ExitNow = mbExit
+End Property
+
+Public Property Let ExitNow(ByVal val As Boolean)
+    mbExit = val
+End Property
+
+Public Property Get ShowConfig() As Boolean
+    ShowConfig = mbShowConfig
+End Property
+
+Public Property Let ShowConfig(ByVal val As Boolean)
+    mbShowConfig = val
+End Property
 
 Private Sub btnShowAnswer_Click()
     txtAnswer.Visible = True
     mbDoAnother = False
+End Sub
+
+Private Sub cmdConfig_Click()
+    ShowConfig = True
+    cmdDone_Click
 End Sub
 
 Private Sub cmdDone_Click()
@@ -130,6 +169,11 @@ End Property
 Public Property Get DoAnother() As Boolean
     DoAnother = mbDoAnother
 End Property
+
+Private Sub cmdExit_Click()
+    ExitNow = True
+    cmdDone_Click
+End Sub
 
 Private Sub cmdNextQuestion_Click()
     cmdDone_Click

@@ -330,6 +330,8 @@ Private Sub cmbSeconds_Click()
 End Sub
 
 Private Sub cmdExit_Click()
+    Me.Hide
+    Form_Unload 0
     End
 End Sub
 
@@ -503,10 +505,14 @@ Private Sub SetStartButton()
 End Sub
 
 Private Sub Form_Unload(Cancel As Integer)
+    On Error GoTo ErrorHandler
+    
     Set gcRegistry = Nothing
     Set mColQuestions = Nothing
     Set mColQuestionsUsed = Nothing
     Set mcolQFiles = Nothing
+ErrorHandler:
+    
 End Sub
 
 Private Sub InitFileList()
@@ -630,6 +636,7 @@ Private Sub mnuPopupEnabled_Click()
     End If
 End Sub
 
+
 'The user has clicked "Open" in the tray menu
 Private Sub mnuPopupOpen_Click()
     Unhook    ' Return event control to windows
@@ -663,7 +670,18 @@ Private Sub tmrMainTimer_Timer()
     If (mlngSecondsElapseds >= desiredSeconds) Then
         StopTimer
         AskQuestion
-        StartTimer
+        While (frmQuestion.DoAnother)
+            AskQuestion
+        Wend
+        If (frmQuestion.ShowConfig) Then
+            frmQuestion.ShowConfig = False 'reset it
+            Me.Show
+        ElseIf (frmQuestion.ExitNow) Then
+            cmdExit_Click
+        Else
+            StartTimer
+        End If
+        
     End If
     
 End Sub
@@ -692,9 +710,6 @@ Private Sub AskQuestion()
     frmQuestion.txtQuestion = Question.Question
     frmQuestion.txtAnswer = Question.Answer
     frmQuestion.Show vbModal, Me
-    If (frmQuestion.DoAnother) Then
-        AskQuestion
-    End If
     
 ErrorHandler:
     Set Question = Nothing
