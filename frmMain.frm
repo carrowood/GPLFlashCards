@@ -6,12 +6,13 @@ Begin VB.Form frmMain
    ClientLeft      =   45
    ClientTop       =   435
    ClientWidth     =   8010
+   Icon            =   "frmMain.frx":0000
    LinkTopic       =   "Form1"
    MaxButton       =   0   'False
    MinButton       =   0   'False
    ScaleHeight     =   8100
    ScaleWidth      =   8010
-   StartUpPosition =   3  'Windows Default
+   StartUpPosition =   2  'CenterScreen
    Begin VB.Frame frmFiles 
       Caption         =   "Files"
       Height          =   4215
@@ -164,7 +165,7 @@ Begin VB.Form frmMain
          Width           =   1335
       End
       Begin VB.Label lblFiles 
-         Caption         =   $"frmMain.frx":0000
+         Caption         =   $"frmMain.frx":0CCA
          Height          =   495
          Left            =   120
          TabIndex        =   12
@@ -229,13 +230,20 @@ Begin VB.Form frmMain
       TabIndex        =   2
       Top             =   120
       Width           =   7815
+      Begin VB.Image Image1 
+         Height          =   960
+         Left            =   6600
+         Picture         =   "frmMain.frx":0D7D
+         Top             =   360
+         Width           =   960
+      End
       Begin VB.Label lblIntroduction 
          Caption         =   "Label1"
          Height          =   1095
          Left            =   120
          TabIndex        =   3
          Top             =   240
-         Width           =   7575
+         Width           =   5535
       End
    End
    Begin VB.CommandButton cmdExit 
