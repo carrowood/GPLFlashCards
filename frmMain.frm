@@ -289,7 +289,12 @@ Attribute VB_Exposed = False
 ' GNU General Public License for more details.
 '----------------------------------------------------------------------------
 '
-' $Id$
+' --- Do not modify these!  SVN does it for you
+' LastChangedDate: $LastChangedDate$
+' LastChangedRevision: $LastChangedRevision$
+' LastChangedBy: $LastChangedBy$
+' HeadURL: $HeadURL$
+' Id: $Id$
 '
 
 Option Explicit
