@@ -1,0 +1,59 @@
+Title: Astronomy
+Description: Misc astronomy related questions
+Category: Astronomy
+
+Q: What is the name of our sun?
+A: Solaris
+
+Q: What planet is most famous for it's rings?
+- Earth
+- Mars
+- Jupiter
+- Saturn
+
+A: Saturn
+
+Q: What is "The Local Group"?
+A: A collection of 3 large and over 30 small galaxies including our Milky Way galaxy
+
+Q: Name the 3 largest galaxies in "The Local Group" in order of size
+A: The 3 largest in order of size are:
+1) Andromeda (M31)
+2) Milky Way
+3) Triangulum (M33)
+
+Q: The galaxy M33 is known by what name?
+A: Triangulum
+
+Q: The galaxy M31 is known by what name?
+A: Andromeda
+
+Q: What is our nearest known galactic neighbor to the Milky Way?
+A:  Sagittarius Dwarf Elliptical Galaxy (SagDEG, NOT SagDIG)
+
+Q: How far away is the nearest galaxy to the milky way?
+A: Sagittarius Dwarf Elliptical Galaxy (SagDEG, NOT SagDIG) is about 80,000 light years away
+
+Q: What galaxy is currently headed for a close encounter with the Milky Way?
+A: Sagittarius Dwarf Elliptical Galaxy (SagDEG, NOT SagDIG)
+
+Q: Name 2 galaxies that are orbiting our Milky Way galaxy
+A: The Large and Small Magellenic Clouds (Galaxies)
+
+Q: What type of galaxies are the Magellanic Clouds?
+A: Irregular dwarf galaxies
+
+Q: What is the diameter of our Milky Way galaxy?
+A: Its diameter is about 100,000 light years
+
+Q: Describe our galaxies position in the Milky Way
+A: Our solar system is thus situated within the outer regions of this galaxy, well within the disk and only about 20 light years above the equatorial symmetry plane but about 28,000 light years from the Galactic Center
+
+Q: What are the 3 constellations of the Sumer Triangle?
+A: Cygnus, Aquilla, Lyra (CAL)
+
+Q: What are the 3 stars of the Sumer Triangle?
+A: Denebe, Altair, Vega  (DAV)
+
+Q: What are the stars and constellations of the Winter Triangle?
+A: Betelgeuse of Orion, Procyon of Canis Minor, and Sirius of Canis Major

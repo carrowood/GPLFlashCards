@@ -1,0 +1,35 @@
+# This file is a modified form of a file submitted to the
+# KDE FlashKard application.
+# FlashKard is distributed under the terms of the GNU General Public License (GPL), Version 2.
+
+Title: Standard Guitar Tuning
+DescriPtion: Asks which notes appear on variious frets for a guitar in standard tuning
+Category: Music
+
+Q: Which six notes appear on the 10th fret for a guitar in standard tuning?
+A: D G C F A D
+
+Q: Which six notes appear on the11th fret for a guitar in standard tuning?
+A: D# G# C# F# A# D#
+
+Q: Which six notes appear on the 1st fret for a guitar in standard tuning?
+A: F Bb Eb Ab C F
+
+Q: Which six notes appear on the 2ndfret for a guitar in standard tuning?
+A: F# B E A C# F#
+Q: Which six notes appear on the 3rd fret for a guitar in standard tuning?
+A: G C F Bb D G
+Q: Which six notes appear on the 4thfret for a guitar in standard tuning?
+A: G# C# F# B D# G#
+Q: Which six notes appear on the 5th fret for a guitar in standard tuning?
+A: A D G C E A
+Q: Which six notes appear on the 6th fret for a guitar in standard tuning?
+A: Bb Eb Ab Db F Bb
+Q: Which six notes appear on the 7th fret for a guitar in standard tuning?
+A: B E A D F# B
+Q: Which six notes appear on the 8th fret for a guitar in standard tuning?
+A: C F Bb Eb G C
+Q: Which six notes appear on the 9th fret for a guitar in standard tuning?
+A: C# F# B E G# C#
+Q: Which six notes appear on the OPEN fret for a guitar in standard tuning?
+A: E A D G B E
