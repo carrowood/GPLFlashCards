@@ -13,8 +13,13 @@ Attribute VB_Name = "modFileUtils"
 ' GNU General Public License for more details.
 '----------------------------------------------------------------------------
 '
-' $Id: $
-'
+' --- Do not modify these!  SVN does it for you
+' $LastChangedDate$
+' $LastChangedRevision$
+' $LastChangedBy$
+' $HeadURL$
+' $Id$
+
 
 
 

@@ -1,7 +1,10 @@
 Attribute VB_Name = "modSysTray"
-'
-' $Id: $
-'
+' --- Do not modify these!  SVN does it for you
+' $LastChangedDate$
+' $LastChangedRevision$
+' $LastChangedBy$
+' $HeadURL$
+' $Id$
 
 
 Option Explicit

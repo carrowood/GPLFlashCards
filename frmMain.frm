@@ -290,12 +290,13 @@ Attribute VB_Exposed = False
 '----------------------------------------------------------------------------
 '
 ' --- Do not modify these!  SVN does it for you
-' LastChangedDate: $LastChangedDate$
-' LastChangedRevision: $LastChangedRevision$
-' LastChangedBy: $LastChangedBy$
-' HeadURL: $HeadURL$
-' Id: $Id$
-'
+' $LastChangedDate$
+' $LastChangedRevision$
+' $LastChangedBy$
+' $HeadURL$
+' $Id$
+
+
 
 Option Explicit
 
