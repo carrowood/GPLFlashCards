@@ -1,6 +1,12 @@
 # This file is a modified form of a file submitted to the
 # KDE FlashKard application.
 # FlashKard is distributed under the terms of the GNU General Public License (GPL), Version 2.
+#
+# $LastChangedDate$
+# $LastChangedRevision$
+# $LastChangedBy$
+# $HeadURL$
+# $Id$
 
 Title: Standard Guitar Tuning
 DescriPtion: Asks which notes appear on variious frets for a guitar in standard tuning
