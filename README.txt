@@ -13,11 +13,11 @@
 '----------------------------------------------------------------------------
 '
 ' --- Do not modify these!  SVN does it for you
-' $LastChangedDate: 2004-08-24 23:11:31 -0400 (Tue, 24 Aug 2004) $
-' $LastChangedRevision: 17 $
-' $LastChangedBy: arrowood $
-' $HeadURL: http://192.168.0.1/svn/public/GPLFlashCards/trunk/modFileUtils.bas $
-' $Id: modFileUtils.bas 17 2004-08-25 03:11:31Z arrowood $
+' $LastChangedDate$
+' $LastChangedRevision$
+' $LastChangedBy$
+' $HeadURL$
+' $Id$
 
 
 
